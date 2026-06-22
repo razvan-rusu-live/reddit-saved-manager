@@ -1,0 +1,11 @@
+# Credentials — never commit
+config/secrets.ps1
+
+# Generated output
+output/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
